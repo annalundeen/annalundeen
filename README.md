@@ -1,10 +1,8 @@
-## Hi there 👋
+## Hi there! 👋
 
-Bioinformatics scientist with experience supporting translational research through analysis of high-dimensional genomic and clinical datasets. Skilled in RNA-seq analysis, predictive modeling, and biomarker discovery to inform clinical decision-making and study design.
+Bioinformatics scientist leveraging RNA-seq, machine learning, and statistical genetics to discover biomarkers that accelerate precision medicine and inform drug development. Experienced in translational genomics, computational biology, predictive modeling, protein structural biology, and entrepreneurship. 
 
-Proficient in statistical programming (R, Python), applied biostatistics, and machine learning for clinical and translational applications. Experienced collaborating with cross-functional scientific, clinical, and business stakeholders to develop analysis plans, validate models, and generate reproducible, regulatory-aligned insights.
-
-Passionate about leveraging bioinformatics and real-world data to advance precision medicine and improve patient outcomes.
+Proven track record collaborating with cross-functional teams (researchers, clinicians, business leaders) to translate computational findings into actionable insights that advance drug development and patient outcomes. Currently seeking roles in biomarker discovery, bioinformatics pipeline development, or computational drug target validation.
 
 <!--
 **annalundeen/annalundeen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
